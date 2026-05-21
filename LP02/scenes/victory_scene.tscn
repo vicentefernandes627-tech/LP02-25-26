@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://r81ii6mh4adr"]
+
+[ext_resource type="Script" uid="uid://dm518ramb3iy0" path="res://scenes/victory_scene.gd" id="1_sl7wn"]
+[ext_resource type="Texture2D" uid="uid://b3jgnwoafdg6b" path="res://assets/111-1110791_ironicmeme-ironic-png-sunglasses-emoji-smileyface-ironic-meme-3907213086.png" id="1_xjjhm"]
+
+[node name="VictoryScene" type="Control" unique_id=769160619]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sl7wn")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=928217383]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_xjjhm")
+
+[node name="Label" type="Label" parent="." unique_id=1418291015]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 64
+text = "You won yay!"
+
+[node name="Button" type="Button" parent="." unique_id=1446644580]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -123.5
+offset_top = 69.5
+offset_right = 123.5
+offset_bottom = 144.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+text = "Play Again"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

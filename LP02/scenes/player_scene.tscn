@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bc4tbfbw7g7sm"]
+
+[ext_resource type="Script" uid="uid://d2ke4584b2bi4" path="res://scripts/player_scene.gd" id="1_iya25"]
+[ext_resource type="PackedScene" uid="uid://du07q7dm1xn5k" path="res://scenes/character.tscn" id="2_lvcr2"]
+[ext_resource type="Texture2D" uid="uid://guiojtj2hl1v" path="res://assets/Goku-PNG-Transparent-Image-902259545.png" id="3_c3371"]
+[ext_resource type="Texture2D" uid="uid://b2cs2yekc5u8n" path="res://assets/493-4939170_dokkan-majin-vegeta-png-transparent-png-3499323852.png" id="4_dgtyx"]
+[ext_resource type="Texture2D" uid="uid://dnnqyg6qpnw0w" path="res://assets/frieza-download-frieza-image-dokkan-dbs-broly-frieza-11563136918rcxam5epyc-3756475335.png" id="5_6w563"]
+[ext_resource type="Texture2D" uid="uid://bh8dy1e72mxrp" path="res://assets/son-gohan-11550716289clubbtj5pw-637249657.png" id="6_ta1uf"]
+
+[node name="PlayerScene" type="Node3D" unique_id=1794107201]
+script = ExtResource("1_iya25")
+
+[node name="Goku" parent="." unique_id=2109211833 instance=ExtResource("2_lvcr2")]
+MAX_HEALTH = 80.0
+moves = ["Kamehameha", "Spirit Bomb", "Items"]
+
+[node name="Sprite3D" parent="Goku" index="0" unique_id=1867212412]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 12.06739, 0)
+texture = ExtResource("3_c3371")
+
+[node name="Vegeta" parent="." unique_id=1078794279 instance=ExtResource("2_lvcr2")]
+MAX_HEALTH = 150.0
+moves = ["Galic Gun", "Final Flash", "Items"]
+
+[node name="Sprite3D" parent="Vegeta" index="0" unique_id=1867212412]
+transform = Transform3D(2.805, 0, 0, 0, 2.805, 0, 0, 0, 2.805, 0, 11.93, 0)
+texture = ExtResource("4_dgtyx")
+
+[node name="Frieza" parent="." unique_id=246847738 instance=ExtResource("2_lvcr2")]
+MAX_HEALTH = 80.0
+moves = ["Tail Slap", "Death Beam", "Items"]
+
+[node name="Sprite3D" parent="Frieza" index="0" unique_id=1867212412]
+transform = Transform3D(2.52, 0, 0, 0, 2.52, 0, 0, 0, 2.52, 0, 10.744, 0)
+texture = ExtResource("5_6w563")
+
+[node name="Gohan" parent="." unique_id=984573384 instance=ExtResource("2_lvcr2")]
+MAX_HEALTH = 70.0
+moves = ["Masenko", "Special Beam Cannon", "Items"]
+
+[node name="Sprite3D" parent="Gohan" index="0" unique_id=1867212412]
+transform = Transform3D(2.38, 0, 0, 0, 2.38, 0, 0, 0, 2.38, 0, 9.73444, 0)
+texture = ExtResource("6_ta1uf")
+
+[editable path="Goku"]
+[editable path="Vegeta"]
+[editable path="Frieza"]
+[editable path="Gohan"]

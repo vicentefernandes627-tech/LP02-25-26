@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dcdcsm5m22mmb"]
+
+[ext_resource type="Script" uid="uid://diyj77e4o6vhy" path="res://scripts/canvas_layer.gd" id="1_c4rma"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c4rma"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1896296754]
+script = ExtResource("1_c4rma")
+
+[node name="Panel" type="Panel" parent="." unique_id=2016991376]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_c4rma")
+
+[node name="Choice" type="GridContainer" parent="Panel" unique_id=1715821281]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+grow_vertical = 0
+columns = 3
+
+[node name="Button" type="Button" parent="Panel/Choice" unique_id=215343833]
+layout_mode = 2
+
+[node name="Button2" type="Button" parent="Panel/Choice" unique_id=498490626]
+layout_mode = 2
+
+[node name="Button3" type="Button" parent="Panel/Choice" unique_id=1771252135]
+layout_mode = 2
+
+[node name="PartyPanel" type="VBoxContainer" parent="." unique_id=1820682603]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+grow_vertical = 0
+
+[node name="EnemyPanel" type="VBoxContainer" parent="." unique_id=1944476110]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[connection signal="pressed" from="Panel/Choice/Button" to="." method="_on_button_pressed"]

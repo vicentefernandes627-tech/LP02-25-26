@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://du07q7dm1xn5k"]
+
+[ext_resource type="Texture2D" uid="uid://c7ika0w7rs45j" path="res://assets/171-1711598_saibamen-dragon-ball-super-emojis-234996494.jpg" id="1_glpr6"]
+[ext_resource type="Script" uid="uid://d2kqmofb20k20" path="res://scripts/character.gd" id="1_lrhn5"]
+[ext_resource type="Texture2D" uid="uid://di5ifukcnwcd2" path="res://assets/1200px-Master_Hand_SSBU-3737058946.png" id="4_my7n2"]
+
+[node name="Character" type="CharacterBody3D" unique_id=2109211833]
+script = ExtResource("1_lrhn5")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1867212412]
+transform = Transform3D(-0.845, 0, -7.387225e-08, 0, 0.845, 0, 7.387225e-08, 0, -0.845, 4.2797146, 2.7035503, 0)
+texture = ExtResource("1_glpr6")
+
+[node name="Focus" type="Sprite3D" parent="." unique_id=580779677]
+transform = Transform3D(-1.03346416e-07, 2.887121e-08, -1.9, 1.554389, 1.0926456, -6.79445e-08, 1.0926456, -1.554389, -8.305164e-08, 5.248313, 2.975073, 5.691164)
+visible = false
+texture = ExtResource("4_my7n2")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=178301475]

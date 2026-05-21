@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://14qmqejw205q"]
+
+[ext_resource type="PackedScene" uid="uid://pulnagdorvel" path="res://scenes/enemy_group.tscn" id="1_kinr6"]
+[ext_resource type="Script" uid="uid://hv10tcqgrers" path="res://scripts/battle_scene.gd" id="1_pxwbd"]
+[ext_resource type="PackedScene" uid="uid://bc4tbfbw7g7sm" path="res://scenes/player_scene.tscn" id="2_8qdv8"]
+[ext_resource type="Texture2D" uid="uid://b1i0ubclthjn0" path="res://assets/wp3161929-3999534042.jpg" id="2_rca61"]
+[ext_resource type="PackedScene" uid="uid://dcdcsm5m22mmb" path="res://scenes/canvas_layer.tscn" id="5_1i8jf"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_8qdv8"]
+panorama = ExtResource("2_rca61")
+
+[sub_resource type="Sky" id="Sky_pxwbd"]
+sky_material = SubResource("PanoramaSkyMaterial_8qdv8")
+
+[sub_resource type="Environment" id="Environment_1i8jf"]
+background_mode = 2
+sky = SubResource("Sky_pxwbd")
+
+[node name="BattleScene" type="Node3D" unique_id=218244730]
+script = ExtResource("1_pxwbd")
+
+[node name="EnemyGroup" parent="." unique_id=631217616 instance=ExtResource("1_kinr6")]
+transform = Transform3D(0.58084506, 0, 0.81401414, 0, 1, 0, -0.81401414, 0, 0.58084506, 7.538416, 0, 20.738459)
+
+[node name="PlayerScene" parent="." unique_id=1794107201 instance=ExtResource("2_8qdv8")]
+transform = Transform3D(0.18822892, 0, 0.12326743, 0, 0.225, 0, -0.12326743, 0, 0.18822892, -10.662207, 0, -17.548138)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=200263114]
+environment = SubResource("Environment_1i8jf")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1779922741]
+transform = Transform3D(0.4913794, 0.18483672, -0.85110617, 0.1281149, 0.95125055, 0.2805514, 0.8614714, -0.24689655, 0.44374454, -18.204529, 11.690139, 12.945049)
+
+[node name="CanvasLayer" parent="." unique_id=1896296754 instance=ExtResource("5_1i8jf")]
+
+[connection signal="next_player" from="EnemyGroup" to="PlayerScene" method="_on_enemy_group_next_player"]
